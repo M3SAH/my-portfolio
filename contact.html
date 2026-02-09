@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact Mesah Jere - Digital Architect" />
+    <title>Contact | Mesah Jere</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/contact.css" />
+  </head>
+  <body>
+    <div class="cursor-glow"></div>
+
+    <header class="navbar">
+      <div class="container navbar-flex">
+        <a href="index.html" class="logo" aria-label="Mesah Jere Home">
+          <span class="logo-dot"></span> MESAH
+        </a>
+
+        <button
+          class="menu-toggle"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="works.html">Works</a></li>
+            <li>
+              <a href="contact.html" class="btn-nav active">Let’s Talk</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact-section">
+        <div class="container contact-grid">
+          <div class="contact-info fade-in">
+            <h1 class="headline">
+              Let’s Build<br />
+              <span class="highlight">Something Solid</span>
+            </h1>
+
+            <p class="subheadline">
+              Have a project, idea, or collaboration in mind? Reach out - I’m
+              open to freelance work and partnerships.
+            </p>
+
+            <div class="location-details">
+              <h3>Get in touch</h3>
+              <p>
+                Based in Chingola, Zambia - working with clients locally and
+                globally. The fastest way to reach me is via WhatsApp.
+              </p>
+            </div>
+
+            <div class="contact-methods">
+              <div class="method-item">
+                <ion-icon name="logo-whatsapp"></ion-icon>
+                <div>
+                  <span>WhatsApp</span>
+                  <p>+260 975 227 400</p>
+                </div>
+              </div>
+
+              <div class="method-item">
+                <ion-icon name="mail-unread-outline"></ion-icon>
+                <div>
+                  <span>Email Me</span>
+                  <p>workwithmesah@gmail.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card fade-in">
+            <form id="contactForm" class="contact-form">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="john@example.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea
+                  id="message"
+                  rows="5"
+                  placeholder="Tell me about your project..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-primary">Send Message</button>
+              <p class="form-note">
+                This will open your default email application.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.4.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.4.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
